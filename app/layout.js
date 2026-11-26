@@ -22,10 +22,10 @@ const display = Unbounded({
 export const metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} | Animation, Motion Design & Custom Website Design & Development`,
+    default: `${site.name} | Animation, Motion Graphics, WordPress & Shopify`,
     template: `%s | ${site.name}`,
   },
-  description: `${site.name} — London-based Motion Designer & Website Designer-Developer. ${site.positioningStatement}`,
+  description: `${site.name} — London-based Visual Artist & Motion Designer. ${site.positioningStatement}`,
   openGraph: {
     siteName: site.name,
     locale: "en_GB",
@@ -33,7 +33,7 @@ export const metadata = {
     images: [
       {
         url: site.defaultOgImage,
-        alt: `${site.name} — Animation, Motion Design & Custom Website Design & Development`,
+        alt: `${site.name} — Animation, Motion Graphics, WordPress & Shopify`,
       },
     ],
   },

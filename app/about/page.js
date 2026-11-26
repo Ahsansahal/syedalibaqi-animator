@@ -8,15 +8,14 @@ import { buildPageMetadata, getBreadcrumbSchema } from "@/data/seo";
 import { about, marquees, site, websiteServices } from "@/data/site";
 
 export const metadata = buildPageMetadata({
-  title: "About Syed Ali Abdul Baqi — Motion Designer & Website Designer-Developer",
-  description: `${about.positioningStatement} Learn about ${site.name}'s background in animation, motion design, and full-stack custom website development in London.`,
+  title: "About Syed Ali Abdul Baqi — Visual Artist & Motion Designer",
+  description: `${about.positioningStatement} Learn about ${site.name}'s background in animation, motion graphics, brand design, WordPress, and Shopify in London.`,
   path: "/about",
   image: about.storyVideo.poster,
   keywords: [
-    "Website Designer and Developer",
+    "Visual Artist London",
     "Motion Designer London",
-    "Custom Website Design and Development",
-    "Full-Stack Website Developer London",
+    "WordPress and Shopify",
     "Syed Ali Abdul Baqi",
   ],
   type: "profile",
@@ -138,66 +137,32 @@ export default function AboutPage() {
         {/* Direct Links to Development Technologies */}
         <Reveal className="mt-10 rounded-[26px] border border-line bg-ink p-8 text-center md:p-10">
           <h3 className="font-display text-lg text-paper md:text-xl">
-            Website Development Technologies
+            Website Development Platforms
           </h3>
           <p className="mx-auto mt-3 max-w-[720px] text-base leading-[1.5] text-muted md:text-lg">
-            Custom-coded websites (including React.js, Next.js, and Laravel) alongside dedicated CMS and e-commerce platforms:
+            Dedicated CMS and e-commerce platform builds on WordPress and Shopify:
           </p>
 
-          <div className="mt-8 grid grid-cols-1 gap-6 text-left lg:grid-cols-12">
-            {/* Custom Website Development (including React.js, Next.js & Laravel) */}
-            <div className="flex flex-col justify-between rounded-[20px] border border-line p-6 md:p-7 lg:col-span-7">
-              <div>
-                <p className="font-display text-[11px] tracking-wide text-accent uppercase">
-                  Custom-Coded Frontend &amp; Full-Stack
-                </p>
-                <h4 className="mt-2 font-display text-base text-paper md:text-lg">
-                  <Link
-                    href={websiteServices.developmentGroup.customDevelopment.href}
-                    className="transition-colors hover:text-accent"
-                  >
-                    {websiteServices.developmentGroup.customDevelopment.label} →
-                  </Link>
-                </h4>
-                <p className="mt-2 text-sm leading-[1.5] text-muted md:text-base">
-                  {websiteServices.developmentGroup.customDevelopment.detail}
-                </p>
-              </div>
-              <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-line/70 pt-4">
-                {websiteServices.developmentGroup.customDevelopment.frameworks.map((fw) => (
-                  <Link
-                    key={fw.href}
-                    href={fw.href}
-                    className="border border-line px-4 py-2 font-display text-xs text-paper transition-colors hover:border-accent hover:text-accent"
-                  >
-                    {fw.shortLabel} →
-                  </Link>
-                ))}
-              </div>
-            </div>
-
-            {/* Dedicated CMS & E-Commerce Platforms */}
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
-              {websiteServices.developmentGroup.platforms.map((platform) => (
-                <Link
-                  key={platform.href}
-                  href={platform.href}
-                  className="group flex flex-col justify-between rounded-[20px] border border-line p-6 transition-colors hover:border-accent"
-                >
-                  <div>
-                    <p className="font-display text-[11px] tracking-wide text-accent uppercase">
-                      Platform Development
-                    </p>
+          <div className="mt-8 grid grid-cols-1 gap-6 text-left sm:grid-cols-2">
+            {websiteServices.developmentGroup.platforms.map((platform) => (
+              <Link
+                key={platform.href}
+                href={platform.href}
+                className="group flex flex-col justify-between rounded-[20px] border border-line p-6 transition-colors hover:border-accent"
+              >
+                <div>
+                  <p className="font-display text-[11px] tracking-wide text-accent uppercase">
+                    Platform Development
+                  </p>
                     <h4 className="mt-2 font-display text-base text-paper transition-colors group-hover:text-accent">
                       {platform.label} →
                     </h4>
                     <p className="mt-2 text-sm leading-[1.45] text-muted">
                       {platform.detail}
                     </p>
-                  </div>
-                </Link>
-              ))}
-            </div>
+                </div>
+              </Link>
+            ))}
           </div>
         </Reveal>
       </section>

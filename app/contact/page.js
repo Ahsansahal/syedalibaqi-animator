@@ -7,13 +7,12 @@ import { buildPageMetadata, getBreadcrumbSchema } from "@/data/seo";
 import { contact, site } from "@/data/site";
 
 export const metadata = buildPageMetadata({
-  title: "Contact — Animation, Motion & Custom Website Projects",
-  description: `Get in touch with ${site.name} in London for animation, motion design, and custom website design & development across WordPress, Shopify, React.js, Next.js, and Laravel.`,
+  title: "Contact — Animation, Motion & Web Projects",
+  description: `Get in touch with ${site.name} in London for animation, motion graphics, brand design, WordPress, and Shopify.`,
   path: "/contact",
   keywords: [
     "Hire Motion Designer London",
-    "Hire Website Designer and Developer",
-    "Custom Website Design and Development Enquiry",
+    "WordPress and Shopify Developer London",
     "Syed Ali Abdul Baqi Contact",
   ],
 });

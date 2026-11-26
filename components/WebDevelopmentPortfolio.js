@@ -15,46 +15,27 @@ import {
  * Portfolio & Connected Capabilities section, styled strictly with the
  * established Wix theme tokens (bg-ink, text-paper, accent, line, Unbounded + Barlow).
  *
- * Separate Portfolio Categories:
- * 1. Animation & Motion Design
- * 2. Custom Website Design
- * 3. WordPress
- * 4. Shopify
- * 5. React.js
- * 6. Next.js
- * 7. Laravel
+ * Categories:
+ * 1. Custom Website Design
+ * 2. WordPress
+ * 3. Shopify
  */
-const CUSTOM_SUB_IDS = ["reactjs", "nextjs", "laravel"];
-
 export default function WebDevelopmentPortfolio({
   showHeading = true,
   showCapabilities = false,
   initialCategory = "all",
   headingTag: HeadingTag = "h2",
 }) {
-  const isInitialSub = CUSTOM_SUB_IDS.includes(initialCategory);
-  const [activeCategory, setActiveCategory] = useState(
-    isInitialSub ? "custom-website-design" : initialCategory
-  );
-  const [activeSubCategory, setActiveSubCategory] = useState(
-    isInitialSub ? initialCategory : "all"
-  );
+  const [activeCategory, setActiveCategory] = useState(initialCategory);
   const [lightboxState, setLightboxState] = useState(null); // { slides, index }
 
   const filtered = webPortfolioProjects.filter((p) => {
     if (activeCategory === "all") return true;
-    if (p.category !== activeCategory) return false;
-    if (activeCategory === "custom-website-design" && activeSubCategory !== "all") {
-      return (p.subCategory || "design") === activeSubCategory;
-    }
-    return true;
+    return p.category === activeCategory;
   });
 
   const activeCategoryMeta = webPortfolioCategories.find(
     (c) => c.id === activeCategory
-  );
-  const activeSubMeta = activeCategoryMeta?.subCategories?.find(
-    (s) => s.id === activeSubCategory
   );
 
   const closeLightbox = useCallback(() => setLightboxState(null), []);
@@ -94,7 +75,7 @@ export default function WebDevelopmentPortfolio({
                 href={websiteServices.designGroup.href}
                 className="font-display text-xs text-accent transition-colors hover:text-paper"
               >
-                Explore Design →
+                Explore Animation &amp; Design →
               </Link>
             </div>
             <p className="mt-3 text-base leading-[1.45] text-muted">
@@ -113,7 +94,7 @@ export default function WebDevelopmentPortfolio({
             </ul>
           </div>
 
-          {/* 2. Website Development (Custom Website Development w/ React.js, Next.js & Laravel + WordPress + Shopify) */}
+          {/* 2. Website Development (WordPress & Shopify) */}
           <div className="rounded-[26px] border border-line bg-ink p-8 md:p-10">
             <div className="flex flex-wrap items-baseline justify-between gap-3">
               <h3 className="font-display text-xl text-paper md:text-2xl">
@@ -130,36 +111,12 @@ export default function WebDevelopmentPortfolio({
               {websiteServices.developmentGroup.summary}
             </p>
 
-            {/* Custom Website Development group including React.js, Next.js & Laravel */}
-            <div className="mt-6 rounded-[20px] border border-line p-5">
-              <Link
-                href={websiteServices.developmentGroup.customDevelopment.href}
-                className="font-display text-sm text-paper transition-colors hover:text-accent"
-              >
-                {websiteServices.developmentGroup.customDevelopment.label} →
-              </Link>
-              <p className="mt-1.5 text-sm leading-[1.45] text-muted">
-                {websiteServices.developmentGroup.customDevelopment.detail}
-              </p>
-              <div className="mt-4 flex flex-wrap items-center gap-2.5">
-                {websiteServices.developmentGroup.customDevelopment.frameworks.map((fw) => (
-                  <Link
-                    key={fw.href}
-                    href={fw.href}
-                    className="border border-line px-3.5 py-1.5 font-display text-xs text-paper transition-colors hover:border-accent hover:text-accent"
-                  >
-                    {fw.shortLabel} →
-                  </Link>
-                ))}
-              </div>
-            </div>
-
             {/* Dedicated CMS & E-Commerce Platforms */}
-            <ul className="mt-5 space-y-3.5">
+            <ul className="mt-6 space-y-4">
               {websiteServices.developmentGroup.platforms.map((tech) => (
                 <li
                   key={tech.href}
-                  className="flex flex-col gap-1 border-b border-line/60 pb-3.5 last:border-b-0 last:pb-0"
+                  className="flex flex-col gap-1 border-b border-line/60 pb-4 last:border-b-0 last:pb-0"
                 >
                   <Link
                     href={tech.href}
@@ -175,7 +132,7 @@ export default function WebDevelopmentPortfolio({
         </Reveal>
       )}
 
-      {/* Portfolio Categories (+ Nested React.js, Next.js & Laravel within Custom Website Design & Development) */}
+      {/* Portfolio Categories */}
       <div
         role="tablist"
         aria-label="Portfolio Categories"
@@ -191,7 +148,6 @@ export default function WebDevelopmentPortfolio({
               aria-selected={isSelected}
               onClick={() => {
                 setActiveCategory(cat.id);
-                setActiveSubCategory("all");
               }}
               className={`border px-5 py-2.5 font-display text-xs tracking-wide transition-colors duration-200 md:text-[13px] ${
                 isSelected
@@ -205,49 +161,13 @@ export default function WebDevelopmentPortfolio({
         })}
       </div>
 
-      {activeCategory === "custom-website-design" &&
-        activeCategoryMeta?.subCategories?.length > 0 && (
-          <div
-            role="tablist"
-            aria-label="Custom Website Development Technologies"
-            className="mt-5 flex flex-wrap items-center justify-center gap-2.5"
-          >
-            <span className="mr-1 font-display text-[11px] tracking-wide text-muted uppercase">
-              Included within Custom Websites:
-            </span>
-            {activeCategoryMeta.subCategories.map((sub) => {
-              const isSubSelected = activeSubCategory === sub.id;
-              return (
-                <button
-                  key={sub.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={isSubSelected}
-                  onClick={() => setActiveSubCategory(sub.id)}
-                  className={`border px-4 py-1.5 font-display text-xs transition-colors duration-200 ${
-                    isSubSelected
-                      ? "border-paper bg-paper text-ink"
-                      : "border-line bg-ink text-muted hover:border-accent hover:text-accent"
-                  }`}
-                >
-                  {sub.label}
-                </button>
-              );
-            })}
-          </div>
-        )}
-
-      {activeCategory !== "all" && (activeSubMeta?.href || activeCategoryMeta?.href) && (
+      {activeCategory !== "all" && activeCategoryMeta?.href && (
         <div className="mt-5 text-center">
           <Link
-            href={activeSubMeta?.href || activeCategoryMeta.href}
+            href={activeCategoryMeta.href}
             className="font-display text-xs text-muted underline-offset-4 transition-colors hover:text-accent hover:underline"
           >
-            View dedicated{" "}
-            {activeSubMeta && activeSubMeta.id !== "all" && activeSubMeta.id !== "design"
-              ? `${activeSubMeta.label} Custom Website Development`
-              : activeCategoryMeta.label}{" "}
-            page →
+            View dedicated {activeCategoryMeta.label} page →
           </Link>
         </div>
       )}

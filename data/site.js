@@ -2,9 +2,9 @@
  * Central content file for the whole site, migrated from the original Wix site
  * (syedalibaqi.co.uk) and aligned with Syed Ali Abdul Baqi's professional positioning:
  *
- * 1. Animation & Motion Design — Primary specialization
- * 2. Custom Website Design & Development — Secondary specialization
- * 3. Full-Stack Website Development — WordPress, Shopify, React.js, Next.js & Laravel
+ * 1. Animation & Motion Graphics — Primary specialization
+ * 2. Brand & Visual Design — Visual identity, packaging, OOH & digital storytelling
+ * 3. Website Development — WordPress & Shopify
  *
  * Gallery items live in ./galleries.js; Portfolio & platform items live in ./webPortfolio.js.
  */
@@ -12,7 +12,7 @@
 export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://syedalibaqi.co.uk",
   name: "Syed Ali Abdul Baqi",
-  role: "Visual Artist, Motion Designer & Website Designer-Developer",
+  role: "Visual Artist, Motion Designer & WordPress / Shopify Developer",
   location: "London",
   country: "United Kingdom",
   email: "Syed_ali_baqi@hotmail.com",
@@ -22,15 +22,15 @@ export const site = {
   cvUrl: null,
   copyright: "© 2026-27 by Syed Ali Abdul Baqi",
   positioningStatement:
-    "I create animations, motion-driven experiences, and custom-designed websites that I develop using modern technologies and platforms.",
+    "I create animations, motion-driven experiences, and brand-led websites built on WordPress and Shopify.",
   defaultOgImage: "/images/2520e1_b191a0a4b2df483caeae69dd792332e7_mv2.png",
   socialBios: {
     headline:
-      "Motion Designer & Website Designer-Developer | Animation, Motion-Driven Experiences & Custom Websites (WordPress, Shopify, React.js, Next.js & Laravel)",
+      "Visual Artist & Motion Designer | Animation, Motion Graphics, Brand Design, WordPress & Shopify",
     short:
-      "I create animations, motion-driven experiences, and custom-designed websites that I develop using WordPress, Shopify, React.js, Next.js, and Laravel. Based in London.",
+      "I create animations, motion-driven experiences, and brand-led websites on WordPress and Shopify. Based in London.",
     long:
-      "London-based Visual Artist, Motion Designer, and Custom Website Designer & Developer. I create animations, motion-driven brand experiences, and custom-designed websites developed end to end across WordPress, Shopify, React.js, Next.js, and Laravel.",
+      "London-based Visual Artist, Motion Designer, and Brand Designer. I create animations, motion-driven brand experiences, and websites built on WordPress and Shopify.",
   },
 };
 
@@ -40,12 +40,13 @@ export const navigation = [
     label: "Work",
     href: "/work",
     children: [
-      { label: "Animation & Motion Design", href: "/work" },
-      { label: "Website Design & Development", href: "/website-design-development" },
+      { label: "Animation and Motion Graphics", href: "/work" },
+      { label: "WordPress & Shopify", href: "/website-design-development" },
       { label: "Case Study", href: "/case-study" },
       { label: "Projects", href: "/projects" },
     ],
   },
+  { label: "Generative AI", href: "/generative-ai" },
   { label: "Album art", href: "/album-art" },
   { label: "Clients", href: "/clients" },
   { label: "About Ali", href: "/about" },
@@ -53,10 +54,10 @@ export const navigation = [
 ];
 
 export const footerLinks = [
-  { label: "Animation & Motion Design", href: "/work" },
-  { label: "Custom Website Design & Development", href: "/website-design-development/custom-website-design" },
+  { label: "Animation & Motion Graphics", href: "/work" },
   { label: "WordPress", href: "/website-design-development/wordpress" },
   { label: "Shopify", href: "/website-design-development/shopify" },
+  { label: "Generative AI", href: "/generative-ai" },
   { label: "Projects", href: "/projects" },
   { label: "About Ali", href: "/about" },
   { label: "Contact", href: "/contact" },
@@ -64,16 +65,16 @@ export const footerLinks = [
 
 // Scrolling marquee rows (Home + About), styled in the original Wix display aesthetic.
 export const marquees = [
-  { text: "Animation & Motion Design", direction: "rtl" },
-  { text: "Custom Website Design & Development", direction: "ltr" },
-  { text: "WordPress · Shopify · React.js · Next.js · Laravel", direction: "rtl" },
+  { text: "Animation & Motion Graphics", direction: "rtl" },
   { text: "Brand Identity & Visual Storytelling", direction: "ltr" },
+  { text: "WordPress · Shopify", direction: "rtl" },
+  { text: "Motion Design", direction: "ltr" },
 ];
 
 export const home = {
   heroLines: ["Syed Ali Abdul Baqi,", "VISUAL ARTIST,", "LONDON"],
   positioningStatement:
-    "I create animations, motion-driven experiences, and custom-designed websites that I develop using modern technologies and platforms.",
+    "I create animations, motion-driven experiences, and brand-led websites built on WordPress and Shopify.",
   showreel: {
     label: "Showreel",
     src: "/videos/2520e1_2630dd87512f4167b86fc56a0a9fca2c.mp4",
@@ -82,63 +83,34 @@ export const home = {
   },
   projectsButton: { label: "Projects", href: "/projects" },
   glimpseLabel: "Glimpse",
-  webPortfolioLabel: "Custom Website Design & Development",
+  webPortfolioLabel: "WordPress & Shopify",
 };
 
 /**
- * Connected Website Service definition — keeping custom visual design and
- * multi-platform technical development unified as one cohesive offering.
+ * Connected Website Service definition — WordPress & Shopify development
+ * paired with design & animation direction.
  */
 export const websiteServices = {
-  title: "Custom Website Design & Development",
+  title: "WordPress & Shopify",
   lead:
-    "I design and develop custom websites based on project requirements, business goals, and the appropriate technology stack — uniting visual website design and full-stack technical development into a single connected workflow.",
+    "Brand-led websites and e-commerce storefronts built on WordPress and Shopify — uniting visual design and motion storytelling with clean platform execution.",
   designGroup: {
-    heading: "1. Custom Website Design",
-    href: "/website-design-development/custom-website-design",
+    heading: "1. Design & Animation",
+    href: "/work",
     summary:
-      "Bespoke visual direction and responsive website layouts crafted around brand identity, conversion clarity, and real technical implementation.",
+      "Visual direction, motion graphics, and brand storytelling crafted to make digital experiences memorable.",
     items: [
-      "Custom Business Website Design",
-      "Creative Website Design",
-      "Landing Page Design",
-      "Responsive Website Design",
-      "Custom Website Layouts",
-      "Website Redesign & Modernization",
-      "Interactive Website Experiences",
+      "Animation & Motion Graphics",
+      "Brand Identity & Art Direction",
+      "Motion-Driven Visual Storytelling",
+      "Responsive Digital Layouts",
+      "Campaign & Launch Creatives",
     ],
   },
   developmentGroup: {
-    heading: "2. Website Development",
+    heading: "2. WordPress & Shopify",
     summary:
-      "Custom-coded websites engineered from the ground up with React.js, Next.js, and Laravel alongside dedicated WordPress and Shopify platform builds.",
-    customDevelopment: {
-      label: "Custom Website Development",
-      shortLabel: "Custom Websites",
-      href: "/website-design-development/custom-website-design",
-      detail:
-        "Bespoke frontend and full-stack websites custom-engineered around your goals using modern frameworks:",
-      frameworks: [
-        {
-          label: "React.js Website Development",
-          shortLabel: "React.js",
-          href: "/website-design-development/reactjs",
-          detail: "Interactive web experiences, motion-driven interfaces & modular components.",
-        },
-        {
-          label: "Next.js Website Development",
-          shortLabel: "Next.js",
-          href: "/website-design-development/nextjs",
-          detail: "Fast App Router websites, static/SSR performance & technical SEO.",
-        },
-        {
-          label: "Laravel Website Development",
-          shortLabel: "Laravel",
-          href: "/website-design-development/laravel",
-          detail: "Custom business web applications, MySQL schemas, client portals & REST APIs.",
-        },
-      ],
-    },
+      "Dedicated CMS and e-commerce builds on WordPress and Shopify.",
     platforms: [
       {
         label: "WordPress Website Development",
@@ -154,12 +126,6 @@ export const websiteServices = {
       },
     ],
     items: [
-      {
-        label: "Custom Website Development (React.js, Next.js & Laravel)",
-        shortLabel: "Custom Website Development",
-        href: "/website-design-development/custom-website-design",
-        detail: "Bespoke frontend and full-stack websites built with React.js, Next.js, and Laravel.",
-      },
       {
         label: "WordPress Website Development",
         shortLabel: "WordPress",
@@ -270,7 +236,7 @@ export const projects = {
       title: "Rezilo: London OOH & Launch Campaign",
       subtitle: "Out-of-Home & Brand Rollout",
       categoryLabel: "Brand Campaign & Custom Web Direction",
-      categoryHref: "/website-design-development/custom-website-design",
+      categoryHref: "/projects",
       body: [
         "High-impact out-of-home campaign rollout across London Underground carriages, Paddington and Victoria station billboards, and street transit shelters for recovery brand Rezilo, paired with dark-mode metallic and cobalt brand lockups.",
       ],
@@ -294,7 +260,7 @@ export const projects = {
       title: "Desi Chai London: Brand & Packaging",
       subtitle: "London Hospitality Identity",
       categoryLabel: "Brand Identity & Custom Web Layouts",
-      categoryHref: "/website-design-development/custom-website-design",
+      categoryHref: "/projects",
       body: [
         "Hospitality brand system and tactile packaging suite crafted for Desi Chai London — uniting custom logo lockups, typography and colour palettes with branded chai cups, maska bun sleeves, takeaway paper bags, loyalty cards, and staff apparel.",
       ],
@@ -354,7 +320,7 @@ export const projects = {
       title: "Dewa Trust: Inclusive Education Series",
       subtitle: "Cultural & Institutional Awareness",
       categoryLabel: "Institutional Campaign & Web Headers",
-      categoryHref: "/website-design-development/custom-website-design",
+      categoryHref: "/projects",
       body: [
         "11-part institutional awareness campaign celebrating inclusive learning since 1967 across World Art Day, Earth Day, World Book Day, World Health Day, and student impact stories.",
       ],
@@ -365,7 +331,7 @@ export const projects = {
       slug: "admiah-digital-branding",
       title: "Admiah Digital: Branding",
       categoryLabel: "Brand Identity & Custom Business Web Design",
-      categoryHref: "/website-design-development/custom-website-design",
+      categoryHref: "/projects",
       body: [
         "Agency Brief: Admiah Digital is a Google Ads agency specializing in highly targeted advertising campaigns that help businesses maximize ROI through data-driven precision and measurable growth. The brief was to create a clean, modern logo and brand identity in a single day that reflects the company's expertise, trustworthiness, and results-focused approach, with a digital-first design adaptable for web, social, and ad placements.",
       ],
@@ -376,7 +342,7 @@ export const projects = {
       slug: "totle-kidswear-brand-identity",
       title: "Brand Identity: Totle (Kidswear)",
       categoryLabel: "Brand Identity & Responsive Web Layouts",
-      categoryHref: "/website-design-development/custom-website-design",
+      categoryHref: "/projects",
       body: [
         "Agency Brief: A fashion label specialising in children's apparel aiming to break into the sector with vibrant branding that conveys children's enthusiasm and energy across logo lockups, character mascot options, colour palettes, and retail packaging.",
       ],
@@ -387,7 +353,7 @@ export const projects = {
       slug: "tratech-consulting-rebranding",
       title: "Tratech Consulting: Rebranding",
       categoryLabel: "Corporate Rebranding & Website Modernization",
-      categoryHref: "/website-design-development/custom-website-design",
+      categoryHref: "/projects",
       body: [
         "Agency Brief: Tratech Consulting engaged us to refresh their logo and evolve the overall brand identity across updated colours, typography, custom iconography, and digital applications — highlighting expertise, reliability, and adaptability in competitive markets.",
       ],
@@ -410,7 +376,7 @@ export const projects = {
       slug: "titan-diversity-inclusion-campaign",
       title: "Titan: D&I campaign",
       categoryLabel: "Digital Campaign & Responsive HTML Layouts",
-      categoryHref: "/website-design-development/custom-website-design",
+      categoryHref: "/projects",
       body: [
         "Agency Brief: Titan from the TATA group commissioned an internal communication campaign of digital emailers promoting Diversity and Inclusion awareness across employees.",
         "Year: 2020",
@@ -477,17 +443,17 @@ export const about = {
     poster: "/images/2520e1_2630dd87512f4167b86fc56a0a9fca2cf003.jpg",
   },
   positioningStatement:
-    "I create animations, motion-driven experiences, and custom-designed websites that I develop using modern technologies and platforms.",
+    "I create animations, motion-driven experiences, and custom-designed websites developed on WordPress and Shopify.",
   bio: [
     "A former dancer turned London-based visual artist, motion designer, and custom website designer & developer with over eight years of creative experience, I translate the rhythm and foundations of movement into visual storytelling and modern digital builds.",
     "With a multidisciplinary background spanning animation, motion graphics, cinematography, and brand direction, I partner with organisations across healthcare, sports nutrition, food and beverage, retail, hospitality, and B2B consulting — delivering work across the United Kingdom, Europe, the Middle East, South Asia, and the United States.",
-    "When creating for the web, I keep visual design and technical engineering tightly connected: designing custom websites around each client's business goals and developing them end to end across WordPress, Shopify, React.js, Next.js, and Laravel.",
+    "When creating for the web, I keep visual design and technical execution tightly connected: designing custom websites around each client's brand and developing them end to end on WordPress and Shopify.",
   ],
   specializations: [
     {
       order: "01",
       tag: "Primary Specialization",
-      title: "Animation & Motion Design",
+      title: "Animation & Motion Graphics",
       description:
         "Showreels, hero campaign films, kinetic typography, stop-motion, social motion spots, and motion-driven digital storytelling.",
       href: "/work",
@@ -495,17 +461,12 @@ export const about = {
     },
     {
       order: "02",
-      tag: "Secondary Specialization",
-      title: "Custom Website Design & Development",
+      tag: "Creative Direction",
+      title: "Brand & Visual Design",
       description:
-        "Connected visual website design and custom-coded full-stack development — responsive business websites, creative landing pages, and bespoke builds engineered with React.js, Next.js, and Laravel.",
-      frameworks: [
-        { label: "React.js", href: "/website-design-development/reactjs" },
-        { label: "Next.js", href: "/website-design-development/nextjs" },
-        { label: "Laravel", href: "/website-design-development/laravel" },
-      ],
-      href: "/website-design-development/custom-website-design",
-      cta: "Explore Custom Websites →",
+        "Visual identities, packaging, out-of-home campaigns, album art, and digital storytelling tailored to each client.",
+      href: "/projects",
+      cta: "Explore Projects →",
     },
     {
       order: "03",
@@ -513,8 +474,8 @@ export const about = {
       title: "WordPress & Shopify Development",
       description:
         "Dedicated CMS and e-commerce platform builds — custom WordPress PHP themes & WooCommerce websites alongside conversion-led Shopify Online Store 2.0 storefronts.",
-      href: "/website-design-development#technologies",
-      cta: "Explore Platforms →",
+      href: "/website-design-development",
+      cta: "Explore WordPress & Shopify →",
     },
   ],
 };
@@ -524,6 +485,6 @@ export const contact = {
   taglineTop: "Your product is almost",
   taglineBottom: "INVISIBLE without branding.",
   intro:
-    "Available for animation & motion design, brand campaigns, and custom website design & development across WordPress, Shopify, React.js, Next.js, and Laravel.",
+    "Available for animation & motion graphics, brand design, and WordPress & Shopify projects.",
   whatsappIcon: "/images/2520e1_851d878d92cc4b3991e5f04dbcc8c693_mv2.png",
 };

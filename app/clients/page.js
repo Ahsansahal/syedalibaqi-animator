@@ -8,11 +8,11 @@ import { clients } from "@/data/site";
 export const metadata = buildPageMetadata({
   title: "Clients & Brand Collaborations",
   description:
-    "Brands and organisations Syed Ali Abdul Baqi has partnered with across animation, motion design, brand storytelling, and custom website design & development.",
+    "Brands and organisations Syed Ali Abdul Baqi has partnered with across animation, motion graphics, brand storytelling, WordPress, and Shopify.",
   path: "/clients",
   keywords: [
     "Motion Design Clients",
-    "Website Design and Development Clients",
+    "WordPress and Shopify Clients",
     "Brand Collaborations London",
   ],
 });

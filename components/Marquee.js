@@ -1,5 +1,5 @@
 /** Infinite scrolling text row (Wix TextMarquee equivalent). Pauses on hover. */
-export default function Marquee({ text, direction = "rtl", duration = 30 }) {
+export default function Marquee({ text, direction = "rtl", duration = 80 }) {
   const items = Array.from({ length: 8 }, (_, i) => i);
   return (
     <div className="marquee overflow-hidden py-1" aria-label={text}>

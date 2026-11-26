@@ -67,7 +67,7 @@ body {
   to { transform: translateX(0); }
 }
 .marquee-track {
-  animation: marquee-rtl var(--marquee-duration, 30s) linear infinite;
+  animation: marquee-rtl var(--marquee-duration, 80s) linear infinite;
 }
 .marquee-track[data-direction="ltr"] {
   animation-name: marquee-ltr;

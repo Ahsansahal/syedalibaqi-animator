@@ -44,7 +44,7 @@ export default async function WebsiteCategoryPage({ params }) {
   const breadcrumbItems = [
     { name: "Home", path: "/" },
     {
-      name: "Custom Website Design & Development",
+      name: "WordPress & Shopify",
       path: "/website-design-development",
     },
     ...(page.parentCategory
@@ -55,16 +55,9 @@ export default async function WebsiteCategoryPage({ params }) {
 
   const breadcrumbSchema = getBreadcrumbSchema(breadcrumbItems);
 
-  const siblingCategories = [
-    ...webPortfolioCategories.filter(
-      (c) => c.id !== "all" && c.id !== page.slug && c.href
-    ),
-    ...(webPortfolioCategories
-      .find((c) => c.id === "custom-website-design")
-      ?.subCategories?.filter(
-        (sub) => sub.href && sub.id !== "design" && sub.id !== page.slug
-      ) || []),
-  ];
+  const siblingCategories = webPortfolioCategories.filter(
+    (c) => c.id !== "all" && c.id !== page.slug && c.href
+  );
 
   return (
     <>
@@ -88,7 +81,7 @@ export default async function WebsiteCategoryPage({ params }) {
               href="/website-design-development"
               className="hover:text-accent"
             >
-              Custom Website Design &amp; Development
+              WordPress &amp; Shopify
             </Link>
           </li>
           {page.parentCategory && (

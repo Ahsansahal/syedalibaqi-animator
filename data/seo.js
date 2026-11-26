@@ -62,7 +62,7 @@ export function getRootGraphSchema() {
         name: site.name,
         url: site.url,
         image: `${site.url}${site.defaultOgImage}`,
-        jobTitle: "Motion Designer & Custom Website Designer-Developer",
+        jobTitle: "Visual Artist & Motion Designer",
         description: site.positioningStatement,
         email: site.email,
         telephone: site.phones[0]?.tel,
@@ -72,20 +72,11 @@ export function getRootGraphSchema() {
           addressCountry: "GB",
         },
         knowsAbout: [
-          "Animation & Motion Design",
-          "Motion Graphics",
-          "Custom Website Design",
-          "Custom Website Development",
-          "Responsive Website Design",
-          "Landing Page Design",
-          "Website Redesign & Modernization",
-          "Interactive Website Experiences",
+          "Animation & Motion Graphics",
+          "Motion Design",
+          "Brand Identity & Visual Storytelling",
           "WordPress Website Development",
           "Shopify Website Development",
-          "React.js Website Development",
-          "Next.js Website Development",
-          "Laravel Website Development",
-          "Full-Stack Website Development",
         ],
       },
       {
@@ -100,7 +91,7 @@ export function getRootGraphSchema() {
       {
         "@type": "ProfessionalService",
         "@id": `${site.url}/#service`,
-        name: `${site.name} — Animation, Motion Design & Custom Website Design & Development`,
+        name: `${site.name} — Animation, Motion Graphics, Design, WordPress & Shopify`,
         url: site.url,
         image: `${site.url}${site.defaultOgImage}`,
         description: site.positioningStatement,
@@ -114,40 +105,16 @@ export function getRootGraphSchema() {
         ],
         hasOfferCatalog: {
           "@type": "OfferCatalog",
-          name: "Animation, Motion Design & Custom Website Services",
+          name: "Animation, Motion Graphics, WordPress & Shopify Services",
           itemListElement: [
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Animation & Motion Design",
+                name: "Animation & Motion Graphics",
                 description:
                   "Showreels, hero campaign films, kinetic typography, stop-motion, and motion-driven brand experiences.",
                 url: `${site.url}/work`,
-              },
-            },
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Service",
-                name: "Custom Website Design & Development",
-                description: websiteServices.lead,
-                url: `${site.url}/website-design-development/custom-website-design`,
-                hasOfferCatalog: {
-                  "@type": "OfferCatalog",
-                  name: "Custom Website Development Frameworks",
-                  itemListElement: websiteServices.developmentGroup.customDevelopment.frameworks.map(
-                    (fw) => ({
-                      "@type": "Offer",
-                      itemOffered: {
-                        "@type": "Service",
-                        name: fw.label,
-                        description: fw.detail,
-                        url: `${site.url}${fw.href}`,
-                      },
-                    })
-                  ),
-                },
               },
             },
             ...websiteServices.developmentGroup.platforms.map((tech) => ({

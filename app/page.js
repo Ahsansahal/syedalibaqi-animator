@@ -10,15 +10,15 @@ import { buildPageMetadata } from "@/data/seo";
 import { home, marquees, site } from "@/data/site";
 
 export const metadata = buildPageMetadata({
-  title: `${site.name} | Animation, Motion Design & Custom Website Design & Development`,
+  title: `${site.name} | Animation, Motion Graphics, Design, WordPress & Shopify`,
   absoluteTitle: true,
-  description: `${site.positioningStatement} Explore showreels, motion-driven brand campaigns, and custom websites by ${site.name} in London.`,
+  description: `${site.positioningStatement} Explore showreels, motion-driven brand campaigns, and WordPress & Shopify work by ${site.name} in London.`,
   path: "/",
   keywords: [
-    "Animation and Motion Design",
+    "Animation and Motion Graphics",
     "Motion Designer London",
-    "Custom Website Design and Development",
-    "Website Designer and Developer",
+    "WordPress Website Development",
+    "Shopify Website Development",
     "Syed Ali Abdul Baqi",
   ],
 });
@@ -44,13 +44,13 @@ export default function HomePage() {
               href="/work"
               className="text-paper transition-colors hover:text-accent"
             >
-              01 · Animation &amp; Motion Design →
+              01 · Animation &amp; Motion Graphics →
             </Link>
             <Link
               href="/website-design-development"
               className="text-paper transition-colors hover:text-accent"
             >
-              02 · Custom Website Design &amp; Development →
+              02 · WordPress &amp; Shopify →
             </Link>
           </div>
         </Reveal>

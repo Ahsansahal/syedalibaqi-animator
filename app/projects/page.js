@@ -14,14 +14,13 @@ import { projects } from "@/data/site";
 export const metadata = buildPageMetadata({
   title: "Projects & Selected Portfolio",
   description:
-    "Selected projects by Syed Ali Abdul Baqi spanning motion-driven brand campaigns, visual identities, packaging, OOH, and custom website design & development across WordPress, Shopify, React.js, Next.js, and Laravel.",
+    "Selected projects by Syed Ali Abdul Baqi spanning motion-driven brand campaigns, visual identities, packaging, OOH, WordPress, and Shopify.",
   path: "/projects",
   image: projects.headerImage,
   keywords: [
-    "Animation and Motion Design Portfolio",
-    "Custom Website Design Portfolio",
+    "Animation and Motion Graphics Portfolio",
     "Brand Campaigns and Visual Identity",
-    "Website Designer and Developer Projects",
+    "WordPress and Shopify Projects",
   ],
 });
 
